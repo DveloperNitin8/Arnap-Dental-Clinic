@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Annapurna Dental Clinic | Trusted & Gentle Dental Care in Barapali</title>
+    <meta name="description" content="Annapurna Dental Clinic in Barapali offers professional, gentle, and trusted dental care for the whole family. Book your appointment today for a healthy smile.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons (Lucide via CDN) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i data-lucide="tooth" class="logo-icon"></i>
+                <div class="logo-text">
+                    <span class="logo-highlight">Annapurna</span> Dental Clinic
+                    <small>ଅନ୍ନପୂର୍ଣ୍ଣା ଡେଣ୍ଟାଲ କ୍ଲିନିକ୍</small>
+                </div>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About Us</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="tel:+919437537808" class="btn btn-outline call-btn-header">
+                    <i data-lucide="phone"></i> +91 94375 37808
+                </a>
+                <a href="#contact" class="btn btn-primary book-btn-header">Book Appointment</a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="rating-badge animate-fade-in-up">
+                    <div class="stars">
+                        <i data-lucide="star" class="star filled"></i>
+                        <i data-lucide="star" class="star filled"></i>
+                        <i data-lucide="star" class="star filled"></i>
+                        <i data-lucide="star" class="star filled"></i>
+                        <i data-lucide="star" class="star filled"></i>
+                    </div>
+                    <span>4.9 Rating from 77+ Happy Patients</span>
+                </div>
+                
+                <h1 class="hero-title animate-fade-in-up" style="animation-delay: 0.1s;">Healthy Smiles Start Here</h1>
+                <h2 class="hero-subtitle animate-fade-in-up" style="animation-delay: 0.2s;">
+                    Trusted & Gentle Dental Care in <span>Barapali</span>
+                </h2>
+                
+                <p class="hero-description animate-fade-in-up" style="animation-delay: 0.3s;">
+                    Providing professional dental treatment with a focus on comfort, hygiene, and long-lasting results. Trusted by families across Barapali.
+                </p>
+
+                <div class="hero-actions animate-fade-in-up" style="animation-delay: 0.4s;">
+                    <a href="#contact" class="btn btn-primary btn-large">Book Appointment</a>
+                    <a href="tel:+919437537808" class="btn btn-secondary btn-large">
+                        <i data-lucide="phone"></i> Call Now
+                    </a>
+                </div>
+
+                <div class="hero-info animate-fade-in-up" style="animation-delay: 0.5s;">
+                    <div class="info-item">
+                        <i data-lucide="map-pin"></i>
+                        <a href="https://maps.google.com/?q=Infront+of+Gangadhar+Statue,+Bus+Stand,+Main+Road,+Barapali+Town,+Barpali,+Odisha+768029,+India" target="_blank" rel="noopener noreferrer">
+                            <span>Main Road, Barpali Town</span>
+                        </a>
+                    </div>
+                    <div class="info-item">
+                        <i data-lucide="clock"></i>
+                        <span>Open Daily: 9 AM - 8 PM</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-image-wrapper animate-fade-in">
+                <!-- Placeholder for Hero Image. Ideally dentists with family or clinic environment -->
+                <div class="hero-image-placeholder">
+                    <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&q=80&w=800" alt="Smiling patient at dentist" class="hero-image">
+                    <div class="floating-badge badge-1">
+                        <i data-lucide="shield-check" class="badge-icon text-primary"></i>
+                        <div class="badge-text">
+                            <strong>100%</strong>
+                            <span>Safe & Hygienic</span>
+                        </div>
+                    </div>
+                    <div class="floating-badge badge-2">
+                        <i data-lucide="users" class="badge-icon text-secondary"></i>
+                        <div class="badge-text">
+                            <strong>Family</strong>
+                            <span>Friendly</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Badges Section -->
+    <section class="trust-badges">
+        <div class="container trust-container">
+            <div class="trust-item reveal-up">
+                <div class="trust-icon-wrapper"><i data-lucide="star"></i></div>
+                <h3>4.9 Patient Rating</h3>
+                <p>Trusted by local community</p>
+            </div>
+            <div class="trust-item reveal-up" style="transition-delay: 0.1s;">
+                <div class="trust-icon-wrapper"><i data-lucide="stethoscope"></i></div>
+                <h3>Professional Care</h3>
+                <p>Expert and gentle treatment</p>
+            </div>
+            <div class="trust-item reveal-up" style="transition-delay: 0.2s;">
+                <div class="trust-icon-wrapper"><i data-lucide="sparkles"></i></div>
+                <h3>Hygienic Clinic</h3>
+                <p>Strict sterilization protocols</p>
+            </div>
+            <div class="trust-item reveal-up" style="transition-delay: 0.3s;">
+                <div class="trust-icon-wrapper"><i data-lucide="heart"></i></div>
+                <h3>Friendly Staff</h3>
+                <p>Comfortable experience</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container about-container">
+            <div class="about-image-wrapper reveal-left">
+                <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=800" alt="Professional Dentist working" class="about-image">
+                <div class="experience-badge">
+                    <span class="number">Trusted</span>
+                    <span class="text">Dental Care<br>in Barapali</span>
+                </div>
+            </div>
+            <div class="about-content reveal-right">
+                <div class="section-tag">About Us</div>
+                <h2 class="section-title">About Annapurna Dental Clinic</h2>
+                <p class="section-description">
+                    Annapurna Dental Clinic is a trusted dental care center located in Barapali, Odisha. Known for its professional treatment and caring approach, the clinic has built a strong reputation among local families.
+                </p>
+                <p class="section-description">
+                    Patients appreciate the clinic for its friendly staff, comfortable environment, and high-quality dental care. With years of patient trust and excellent treatment outcomes, the clinic focuses on delivering long-lasting dental solutions.
+                </p>
+                <ul class="about-features">
+                    <li><i data-lucide="check-circle-2"></i> Highly Professional Treatment</li>
+                    <li><i data-lucide="check-circle-2"></i> Gentle Care for Nervous Patients</li>
+                    <li><i data-lucide="check-circle-2"></i> Long-Lasting Dental Results</li>
+                </ul>
+                <a href="#services" class="btn btn-primary mt-4">Discover Our Services <i data-lucide="arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section bg-gray">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <div class="section-tag">Our Services</div>
+                <h2 class="section-title">Comprehensive Dental Solutions</h2>
+                <p class="section-subtitle">We offer a wide range of top-quality dental treatments tailored to your specific needs.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card reveal-up">
+                    <div class="service-icon"><i data-lucide="stethoscope"></i></div>
+                    <h3>Consultation & Checkup</h3>
+                    <p>Comprehensive dental examination and personalized consultation.</p>
+                    <a href="#contact" class="service-link">Book Appointment <i data-lucide="chevron-right"></i></a>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card reveal-up" style="transition-delay: 0.1s;">
+                    <div class="service-icon"><i data-lucide="sparkles"></i></div>
+                    <h3>Teeth Cleaning & Scaling</h3>
+                    <p>Professional cleaning to prevent cavities and maintain fresh breath.</p>
+                    <a href="#contact" class="service-link">Book Appointment <i data-lucide="chevron-right"></i></a>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card reveal-up" style="transition-delay: 0.2s;">
+                    <div class="service-icon"><i data-lucide="layers"></i></div>
+                    <h3>Tooth Filling</h3>
+                    <p>Durable and tooth-colored fillings to restore decayed teeth perfectly.</p>
+                    <a href="#contact" class="service-link">Book Appointment <i data-lucide="chevron-right"></i></a>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card reveal-up" style="transition-delay: 0.3s;">
+                    <div class="service-icon"><i data-lucide="activity"></i></div>
+                    <h3>Root Canal Treatment</h3>
+                    <p>Painless root canal procedures to save infected or severely decayed teeth.</p>
+                    <a href="#contact" class="service-link">Book Appointment <i data-lucide="chevron-right"></i></a>
+                </div>
+                <!-- Service 5 -->
+                <div class="service-card reveal-up">
+                    <div class="service-icon"><i data-lucide="scissors"></i></div>
+                    <h3>Tooth Extraction</h3>
+                    <p>Safe, gentle, and comfortable tooth removal when necessary.</p>
+                    <a href="#contact" class="service-link">Book Appointment <i data-lucide="chevron-right"></i></a>
+                </div>
+                <!-- Service 6 -->
+                <div class="service-card reveal-up" style="transition-delay: 0.1s;">
+                    <div class="service-icon"><i data-lucide="baby"></i></div>
+                    <h3>Pediatric Dental Care</h3>
+                    <p>Specialized and friendly dental care for children of all ages.</p>
+                    <a href="#contact" class="service-link">Book Appointment <i data-lucide="chevron-right"></i></a>
+                </div>
+                <!-- Service 7 -->
+                <div class="service-card reveal-up" style="transition-delay: 0.2s;">
+                    <div class="service-icon"><i data-lucide="droplet"></i></div>
+                    <h3>Gum Treatment</h3>
+                    <p>Effective therapies to treat periodontal diseases and improve gum health.</p>
+                    <a href="#contact" class="service-link">Book Appointment <i data-lucide="chevron-right"></i></a>
+                </div>
+                 <!-- Service 8 -->
+                 <div class="service-card reveal-up" style="transition-delay: 0.3s;">
+                    <div class="service-icon"><i data-lucide="shield"></i></div>
+                    <h3>Preventive Dental Care</h3>
+                    <p>Fluoride treatments and sealants to protect your teeth long-term.</p>
+                    <a href="#contact" class="service-link">Book Appointment <i data-lucide="chevron-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Patient Reviews Section -->
+    <section id="reviews" class="reviews section">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <div class="section-tag">Testimonials</div>
+                <h2 class="section-title">What Our Patients Say</h2>
+                <div class="google-rating">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" alt="Google Logo" class="g-logo">
+                    <span class="rating-number">4.9</span>
+                    <div class="stars">
+                        <i data-lucide="star" class="star filled"></i>
+                        <i data-lucide="star" class="star filled"></i>
+                        <i data-lucide="star" class="star filled"></i>
+                        <i data-lucide="star" class="star filled"></i>
+                        <i data-lucide="star" class="star filled"></i>
+                    </div>
+                    <span>(77 Reviews)</span>
+                </div>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card reveal-up">
+                    <div class="review-stars">
+                        <i data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i>
+                    </div>
+                    <p class="review-text">"I was treated here two years ago and the results are still excellent. The treatment was very professional. Highly recommended for any dental issues."</p>
+                    <div class="reviewer">
+                        <div class="avatar">S</div>
+                        <div class="reviewer-info">
+                            <h4>Santosh K.</h4>
+                            <span>Patient</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card reveal-up" style="transition-delay: 0.1s;">
+                    <div class="review-stars">
+                        <i data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i>
+                    </div>
+                    <p class="review-text">"The doctor and staff are very humble and caring. I felt comfortable during the entire treatment. The clinic is very clean and hygienic."</p>
+                    <div class="reviewer">
+                        <div class="avatar">R</div>
+                        <div class="reviewer-info">
+                            <h4>Rina M.</h4>
+                            <span>Patient</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card reveal-up" style="transition-delay: 0.2s;">
+                    <div class="review-stars">
+                        <i data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i><i data-lucide="star" class="filled"></i>
+                    </div>
+                    <p class="review-text">"Amazing dentist. Even my child felt comfortable during the visit. They explain everything clearly and gently. Best dental clinic in Barapali."</p>
+                    <div class="reviewer">
+                        <div class="avatar">P</div>
+                        <div class="reviewer-info">
+                            <h4>Prakash S.</h4>
+                            <span>Parent</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clinic Location & Contact Section -->
+    <section id="contact" class="contact section bg-gray">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info reveal-left">
+                    <div class="section-tag">Visit Us</div>
+                    <h2 class="section-title">Visit Our Clinic</h2>
+                    <p class="section-description">We are conveniently located in the heart of Barapali. Drop by or schedule an appointment for professional dental care.</p>
+                    
+                    <div class="info-list">
+                        <div class="info-box">
+                            <div class="icon-box"><i data-lucide="map-pin"></i></div>
+                            <div class="info-content">
+                                <h3>Address</h3>
+                                <p>Infront of Gangadhar Statue, Bus Stand, Main Road<br>Barapali Town, Barpali, Odisha 768029</p>
+                            </div>
+                        </div>
+
+                        <div class="info-box">
+                            <div class="icon-box"><i data-lucide="phone"></i></div>
+                            <div class="info-content">
+                                <h3>Phone</h3>
+                                <p><a href="tel:+919437537808">+91 94375 37808</a></p>
+                            </div>
+                        </div>
+
+                        <div class="info-box">
+                            <div class="icon-box"><i data-lucide="clock"></i></div>
+                            <div class="info-content">
+                                <h3>Working Hours</h3>
+                                <p>Monday – Sunday<br><strong>9:00 AM – 8:00 PM</strong></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="map-container reveal-right">
+                    <!-- Embed Google Maps here. For demo using placeholder iframe to simulate map -->
+                    <div class="map-wrapper">
+                         <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14902.942371971776!2d83.58249673859669!3d21.171804791054358!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a20d41829e7c5b7%3A0x6bfaa65e79ffcb30!2sBarpali%2C%20Odisha%20768029!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta">
+        <div class="container text-center reveal-up">
+            <h2 class="cta-title">Book Your Dental Appointment Today</h2>
+            <p class="cta-text">Take the first step toward a healthier and brighter smile. Our team is ready to provide comfortable and professional dental care.</p>
+            <div class="cta-actions">
+                <a href="#contact" class="btn btn-primary btn-large">Book Appointment</a>
+                <a href="tel:+919437537808" class="btn btn-secondary btn-large">
+                    <i data-lucide="phone"></i> Call Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo footer-logo">
+                        <i data-lucide="tooth" class="logo-icon"></i>
+                        <div class="logo-text">
+                            <span class="logo-highlight">Annapurna</span>
+                            <small>Dental Clinic</small>
+                        </div>
+                    </a>
+                    <p class="footer-desc">Providing trusted, gentle, and professional dental care for the entire family in Barapali.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                        <a href="#" class="social-icon" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                        <a href="#" class="social-icon" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links-group">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Clinic</a></li>
+                        <li><a href="#services">Our Services</a></li>
+                        <li><a href="#reviews">Patient Reviews</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links-group">
+                    <h3>Our Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#services">Dental Checkup</a></li>
+                        <li><a href="#services">Teeth Cleaning</a></li>
+                        <li><a href="#services">Root Canal</a></li>
+                        <li><a href="#services">Tooth Extraction</a></li>
+                        <li><a href="#services">Pediatric Care</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h3>Contact Information</h3>
+                    <p><i data-lucide="map-pin"></i> Infront of Gangadhar Statue, Bus Stand, Main Road, Barapali, Odisha</p>
+                    <p><i data-lucide="phone"></i> <a href="tel:+919437537808">+91 94375 37808</a></p>
+                    <p><i data-lucide="clock"></i> Mon-Sun: 9:00 AM - 8:00 PM</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Annapurna Dental Clinic – All Rights Reserved. Designed by DeveloperNitin IT Lab.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Mobile Call Button -->
+    <a href="tel:+919437537808" class="floating-call-btn" aria-label="Call Now">
+        <i data-lucide="phone"></i>
+    </a>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
